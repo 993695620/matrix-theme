@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#05050f",
+    "--foreground": "#cadce8",
+    "--muted-foreground": "#525b7a",
+    "--primary": "#00e68a",
+    "--primary-foreground": "#03120b",
+    "--accent": "rgba(139, 92, 246, 0.16)",
+    "--ring": "#a77bff",
+    "--border": "rgba(139, 92, 246, 0.22)",
+    "--popover": "rgba(8, 9, 22, 0.96)",
+    "--sidebar": "rgba(5, 6, 16, 0.84)",
+    "--editor-surface": "rgba(4, 5, 13, 0.86)",
+    "--editor-selection": "rgba(139, 92, 246, 0.26)",
+    "--text-link": "#38e8ff",
+    "--diff-added": "#00e68a",
+    "--diff-removed": "#ff3870"
+  },
+  "tokenColors": [
+    { "scope": "comment", "settings": { "foreground": "#4b5273", "fontStyle": "italic" } },
+    { "scope": ["keyword", "storage"], "settings": { "foreground": "#b388ff", "fontStyle": "bold" } },
+    { "scope": "string", "settings": { "foreground": "#7de6c3" } },
+    { "scope": ["string.regexp", "constant.character.escape"], "settings": { "foreground": "#e0b872" } },
+    { "scope": ["constant.numeric", "constant.language"], "settings": { "foreground": "#d2a8ff" } },
+    { "scope": ["entity.name.function", "support.function"], "settings": { "foreground": "#38e8ff" } },
+    { "scope": ["entity.name.type", "entity.name.class", "support.type"], "settings": { "foreground": "#7aa2ff" } },
+    { "scope": ["support.type.property-name", "meta.object-literal.key"], "settings": { "foreground": "#7aa2ff" } },
+    { "scope": "entity.name.tag", "settings": { "foreground": "#00e68a" } },
+    { "scope": "entity.other.attribute-name", "settings": { "foreground": "#38e8ff" } },
+    { "scope": ["meta.decorator", "storage.type.annotation"], "settings": { "foreground": "#00e68a", "fontStyle": "italic" } },
+    { "scope": "variable", "settings": { "foreground": "#cadce8" } },
+    { "scope": "variable.parameter", "settings": { "foreground": "#e0b872", "fontStyle": "italic" } },
+    { "scope": "keyword.operator", "settings": { "foreground": "#00e68a" } },
+    { "scope": "punctuation", "settings": { "foreground": "#525b7a" } },
+    { "scope": "markup.heading", "settings": { "foreground": "#00e68a", "fontStyle": "bold" } },
+    { "scope": "markup.bold", "settings": { "foreground": "#ebf5ff", "fontStyle": "bold" } },
+    { "scope": "markup.italic", "settings": { "foreground": "#d2a8ff", "fontStyle": "italic" } },
+    { "scope": "markup.inline.raw", "settings": { "foreground": "#38e8ff" } },
+    { "scope": "markup.underline.link", "settings": { "foreground": "#38e8ff", "fontStyle": "underline" } },
+    { "scope": "invalid", "settings": { "foreground": "#ff3870" } }
+  ],
+  "background": {
+    "path": "images/quantum-abyss.jpg",
+    "opacity": 0.32,
+    "size": "cover",
+    "position": "center"
+  }
+}

@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "matrix-theme",
   "name": "黑客帝国主题",
-  "version": "1.0.0",
-  "description": "黑客帝国风格主题:黑底荧光绿界面、代码高亮、终端配色与数字雨背景。",
+  "version": "1.2.0",
+  "description": "黑客帝国风格主题：包含幽影量子（科技神秘）、赛博科技（Matrix 2.0）与经典纯绿三版本界面、霓虹代码高亮、双终端配色与数字雨背景。",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.254"
@@ -12,12 +12,27 @@
   "contributes": {
     "themes": [
       {
+        "id": "matrix-abyss",
+        "title": "黑客帝国 · 幽影量子",
+        "path": "themes/matrix-abyss.json"
+      },
+      {
         "id": "matrix-dark",
-        "title": "黑客帝国主题",
+        "title": "黑客帝国 · 赛博科技",
         "path": "themes/matrix-dark.json"
+      },
+      {
+        "id": "matrix-classic",
+        "title": "黑客帝国 · 经典纯绿",
+        "path": "themes/matrix-classic.json"
       }
     ],
     "terminalThemes": [
+      {
+        "id": "matrix-abyss-terminal",
+        "title": "黑客帝国 · 幽影量子终端",
+        "path": "themes/matrix-abyss-terminal.json"
+      },
       {
         "id": "matrix-terminal",
         "title": "黑客帝国终端",
