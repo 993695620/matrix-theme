@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "matrix-theme",
+  "name": "黑客帝国主题",
+  "version": "1.0.0",
+  "description": "黑客帝国风格主题:黑底荧光绿界面、代码高亮、终端配色与数字雨背景。",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.254"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "matrix-dark",
+        "title": "黑客帝国主题",
+        "path": "themes/matrix-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "matrix-terminal",
+        "title": "黑客帝国终端",
+        "path": "themes/matrix-terminal.json"
+      }
+    ]
+  }
+}
